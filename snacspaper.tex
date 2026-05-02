@@ -1,0 +1,93 @@
+\documentclass[sigconf]{acmart}
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    \normalfont B\kern-0.5em{\scshape i\kern-0.25em b}\kern-0.8em\TeX}}}
+\setcopyright{rightsretained}
+\acmConference[SNACS '25]{Social Network Analysis for Computer Scientists Course 2025}{Master CS, Fall 2025}{Leiden, the Netherlands}
+\copyrightyear{2025}
+\acmYear{2025}
+\acmISBN{}
+\acmDOI{}
+%%%% Do not modify lines 1-11
+
+\begin{document}
+
+\title{Your Original and Relevant Course Project Title}
+\subtitle{ Social Network Analysis for Computer Scientists --- Course paper} % do not modify thi
+
+\author{Student name 1}
+%\orcid{0000-0001-5468-1030}
+\email{student2@umail.leidenuniv.nl}
+\affiliation{
+  \institution{LIACS, Leiden University}
+  \city{}
+  \country{}}
+
+\author{Student name 2}
+%\orcid{0000-0001-5468-1030}
+\email{student2@umail.leidenuniv.nl}
+\affiliation{
+  \institution{LIACS, Leiden University}
+  \city{}  
+  \country{}}
+
+\renewcommand{\shortauthors}{Lastname1 and Lastname2}
+
+\keywords{keyword1, keyword2, social network analysis, network science}
+
+\begin{abstract}
+
+% The abstract summarizes the entire paper: context, problem, solution, approach, data, concrete experimental results, conclusion and real-world implications. But, shortly, so in half a column or so. You may write this as the very last thing.
+
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+% Textual description of the context, the main problem considered, why it is important, how it is addressed in other works (already providing some key references), and what real-world applications of this problem are. How is this paper going to contribute w.r.t. existing techniques and related/previous work? End with a (second-to-last) paragraph on what the contributions of the paper are (so, which problems you solve or which research questions you address), and finally a paragraph on how the remainder of the paper is organized.
+
+\section{Related work}
+
+% briefly discuss other papers related to this work, or previous work describing other approaches for the same problem. end with a statement on how your paper contributes to these works.
+
+\section{Preliminaries}
+
+% Necessary notation, formal definitions, if needed theorems, and a problem statement. Explain nontrivial notation upon first use. If applicable, give a formal problem statement and say something about space and time complexity. 
+
+\section{Approach}
+
+% Factually present your solution to the problem studied in the paper. This may include a repetition in your own words of the original paper that you studied. Strive to have at least one explanatory picture that explains the approach, perhaps using the tikz package, or more algorithmically using the algorithm(ic) package. Distinguish between previously introduced methods and your contribution clearly, for example by using subsections named after the various (components of the) approach(es).  
+			
+\section{Data}
+
+% what datasets did you use, what types of networks do they represent, where did you obtain the data? did you do any processing? give a table describing data characteristics, such as number of nodes, edges, average degree, etc. 
+% Is the data possible biased and how does this affect the experiments? 
+
+\section{Experiments}
+
+% Subsections on for example the experimental setup (which software, hardware and parameters did you choose), as well as the results of applying your approach to the data you described in preceding sections, leading to results that answer your research questions. You likely present some tables and figures. Remember captions and axis labels. 
+
+% Think of incorporating the followng: What experiments can be used to compare, test and verify the suggested approaches? What do you measure in each experiment? Quality, running time, error size? Be precise. For datasets that perform either very well or not so well, try to find out why. Zoom in with additional experiments on noticeable results.  Can you relate the performance of the algorithms to some of the properties of the datasets? Or: can you define for which particular datasets a certain technique works well, and why? Make sure that the type of data/result that you want to communicate is suitable for the chosen presentation mode. 
+
+\section{Conclusion}
+
+% summarize in at most one column the main results of the paper, stating how you addressed the problem statement and how the experiments help understand whether  the approach works (or not). end with one or two short suggestions for future work. 
+
+% Think of the following: What was our problem statement again? (1 sentence) What was learned from the experiments? To what extend can the problem be solved? What works, what does not? What remain open problems? Can you give suggestions for future work in this area?
+
+\begin{acks}
+% optional: acknowledgments, so people or organizations you wish to thank 
+\end{acks}
+
+% You are responsibly for providing a list of complete and precise references. For an article (@article or @inproceedings), provide author, title of work, journal- or conference name, page numbers and year. For a book, provide author, title, press and year. For a website, provide author, title, URL and date accessed.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{snacspaper} % put your references in bibtex format in snacspaper.bib
+
+%\appendix
+%\section{Robustness checks}
+% Appendixes are optional for the course project. they can contain proofs, figures or tables that do not fit in the main body of the text, but are handy as background information
+
+\end{document}
+\endinput
